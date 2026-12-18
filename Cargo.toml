@@ -1,0 +1,18 @@
+[package]
+name = "ara1995"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1995 Food Origins Timeline - history and origin journeys of foods timeline, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1995"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1995"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
